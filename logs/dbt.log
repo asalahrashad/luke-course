@@ -1,9 +1,0 @@
-==================== 2026-12-14T13:40:25.234425Z | 01a274c8-79fa-7b02-84c0-cc56a1e0ee8a ====================
-13:40:25.239733 [info ]: Installing dbt project and profile setup
-13:40:25.259858 [info ]: Info Created .vscode/extensions.json with dbt extension recommendation
-13:40:25.262876 [info ]: Success Project created successfully!
-13:40:25.263221 [info ]: Info Project name: analytics
-13:40:25.263544 [info ]: Info Project directory: analytics
-13:40:25.957776 [info ]: 
-==================== Execution Summary =====================
-Finished 'init' successfully [723ms]
