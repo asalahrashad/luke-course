@@ -1,0 +1,19 @@
+[project]
+name = "luke-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Ahmed Salah Rashad", email = "asalahrash4d@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb-cli>=2.0.1",
+]
+
+[project.scripts]
+luke-course = "luke_course:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
